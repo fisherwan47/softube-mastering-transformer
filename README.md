@@ -62,3 +62,4 @@ Set the Mix knob to 100 percent for the first week so you learn what the transfo
 Softube and Softube Mastering Transformer are trademarks of their respective owner. This page is an independent user interview and is not affiliated with or endorsed by the vendor. Version details may differ.
 
 <!-- m:e3cf18475f -->
+
